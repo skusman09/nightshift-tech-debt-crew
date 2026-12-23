@@ -1,0 +1,449 @@
+2026-12-23T11:42:46.303Z [INFO] [TARGET] working tree: C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\target-workdir-2026-12-23T11-42-45-438Z (branch night-shift/2026-12-23T11-42-45-438Z)
+2026-12-23T11:42:53.346Z [INFO] [OMEGA] workflow.started
+2026-12-23T11:42:53.348Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T11:42:53.352Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T11:42:53.354Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T11:42:53.359Z [INFO] [SCAN] cycle 1: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T11:42:53.363Z [INFO] [SCAN] source=local queued=3 skipped=0 review=0
+2026-12-23T11:42:53.369Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T11:42:53.371Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T11:42:53.371Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T11:42:53.373Z [INFO] [OMEGA] workflow.finished
+2026-12-23T11:42:53.375Z [INFO] [OMEGA] workflow.started
+2026-12-23T11:42:53.376Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T11:42:53.377Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T11:42:53.377Z [INFO] [OMEGA] workflow.step.started (issue_0_local_loose-equality_calc_js_12)
+2026-12-23T11:42:53.379Z [HANDOFF] scanner -> fixer: issue local:loose-equality:calc.js:12 (local:loose-equality) calc.js:12
+2026-12-23T11:42:53.667Z [INFO] [FIXER] running tirion for local:loose-equality:calc.js:12 (prompt 460 chars, ~115 tokens)
+2026-12-23T11:43:45.720Z [HANDOFF] fixer -> verifier: issue local:loose-equality:calc.js:12: fixer exited with code 0
+2026-12-23T11:43:45.727Z [INFO] [VERIFIER] running checks: node --test
+2026-12-23T11:43:46.496Z [INFO] [GATE] kept local:loose-equality:calc.js:12 as abc3e92d
+2026-12-23T11:43:46.503Z [INFO] [OMEGA] workflow.step.finished (issue_0_local_loose-equality_calc_js_12)
+2026-12-23T11:43:46.506Z [INFO] [OMEGA] workflow.step.started (issue_1_local_unneeded-else_calc_js_14)
+2026-12-23T11:43:46.508Z [HANDOFF] scanner -> fixer: issue local:unneeded-else:calc.js:14 (local:unneeded-else) calc.js:14
+2026-12-23T11:43:46.764Z [INFO] [FIXER] running tirion for local:unneeded-else:calc.js:14 (prompt 476 chars, ~119 tokens)
+2026-12-23T11:50:04.797Z [HANDOFF] fixer -> verifier: issue local:unneeded-else:calc.js:14: fixer exited with code 0
+2026-12-23T11:50:04.802Z [INFO] [VERIFIER] running checks: node --test
+2026-12-23T11:50:05.547Z [INFO] [GATE] kept local:unneeded-else:calc.js:14 as f8f86fb4
+2026-12-23T11:50:05.554Z [INFO] [OMEGA] workflow.step.finished (issue_1_local_unneeded-else_calc_js_14)
+2026-12-23T11:50:05.555Z [INFO] [OMEGA] workflow.step.started (issue_2_local_var-declaration_calc_js_9)
+2026-12-23T11:50:05.559Z [HANDOFF] scanner -> fixer: issue local:var-declaration:calc.js:9 (local:var-declaration) calc.js:9
+2026-12-23T11:50:05.840Z [INFO] [FIXER] running tirion for local:var-declaration:calc.js:9 (prompt 497 chars, ~125 tokens)
+2026-12-23T11:51:57.429Z [WARN] [FIXER] rolled back uncommitted edits for local:var-declaration:calc.js:9 (exit 1)
+2026-12-23T11:51:57.430Z [HANDOFF] fixer -> verifier: issue local:var-declaration:calc.js:9: fixer exited with code 1
+2026-12-23T11:51:57.844Z [INFO] [OMEGA] workflow.step.finished (issue_2_local_var-declaration_calc_js_9)
+2026-12-23T11:51:57.845Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T11:51:58.250Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T11:51:58.251Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T11:51:58.252Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T11:51:58.254Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T11:51:58.256Z [INFO] [OMEGA] workflow.finished
+2026-12-23T11:51:58.257Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T12:09:58.306Z [INFO] [OMEGA] workflow.started
+2026-12-23T12:09:58.309Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T12:09:58.311Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T12:09:58.313Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T12:09:58.316Z [INFO] [SCAN] cycle 2: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T12:09:58.319Z [INFO] [SCAN] source=local queued=1 skipped=2 review=0
+2026-12-23T12:09:58.325Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T12:09:58.327Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T12:09:58.328Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T12:09:58.329Z [INFO] [OMEGA] workflow.finished
+2026-12-23T12:09:58.332Z [INFO] [OMEGA] workflow.started
+2026-12-23T12:09:58.333Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T12:09:58.333Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T12:09:58.335Z [INFO] [OMEGA] workflow.step.started (issue_0_local_var-declaration_calc_js_9)
+2026-12-23T12:09:58.336Z [HANDOFF] scanner -> fixer: issue local:var-declaration:calc.js:9 (local:var-declaration) calc.js:9
+2026-12-23T12:09:58.609Z [INFO] [FIXER] running tirion for local:var-declaration:calc.js:9 (prompt 497 chars, ~125 tokens)
+2026-12-23T12:14:52.550Z [WARN] [FIXER] rolled back uncommitted edits for local:var-declaration:calc.js:9 (exit 1)
+2026-12-23T12:14:52.551Z [HANDOFF] fixer -> verifier: issue local:var-declaration:calc.js:9: fixer exited with code 1
+2026-12-23T12:14:52.877Z [INFO] [OMEGA] workflow.step.finished (issue_0_local_var-declaration_calc_js_9)
+2026-12-23T12:14:52.878Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T12:14:52.906Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T12:14:52.908Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T12:14:52.909Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T12:14:52.910Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T12:14:52.911Z [INFO] [OMEGA] workflow.finished
+2026-12-23T12:14:52.912Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T12:32:54.185Z [INFO] [OMEGA] workflow.started
+2026-12-23T12:32:54.187Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T12:32:54.190Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T12:32:54.196Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T12:32:54.200Z [INFO] [SCAN] cycle 3: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T12:32:54.205Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T12:32:54.214Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T12:32:54.216Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T12:32:54.217Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T12:32:54.219Z [INFO] [OMEGA] workflow.finished
+2026-12-23T12:32:54.221Z [INFO] [OMEGA] workflow.started
+2026-12-23T12:32:54.222Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T12:32:54.222Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T12:32:54.223Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T12:32:54.232Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T12:32:54.236Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T12:32:54.237Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T12:32:54.238Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T12:32:54.239Z [INFO] [OMEGA] workflow.finished
+2026-12-23T12:32:54.239Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T12:50:54.279Z [INFO] [OMEGA] workflow.started
+2026-12-23T12:50:54.282Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T12:50:54.284Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T12:50:54.286Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T12:50:54.291Z [INFO] [SCAN] cycle 4: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T12:50:54.295Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T12:50:54.303Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T12:50:54.306Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T12:50:54.310Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T12:50:54.312Z [INFO] [OMEGA] workflow.finished
+2026-12-23T12:50:54.319Z [INFO] [OMEGA] workflow.started
+2026-12-23T12:50:54.323Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T12:50:54.326Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T12:50:54.331Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T12:50:54.340Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T12:50:54.341Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T12:50:54.342Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T12:50:54.343Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T12:50:54.344Z [INFO] [OMEGA] workflow.finished
+2026-12-23T12:50:54.345Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T13:08:54.365Z [INFO] [OMEGA] workflow.started
+2026-12-23T13:08:54.367Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T13:08:54.368Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T13:08:54.370Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T13:08:54.373Z [INFO] [SCAN] cycle 5: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T13:08:54.376Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T13:08:54.388Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T13:08:54.389Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T13:08:54.390Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T13:08:54.391Z [INFO] [OMEGA] workflow.finished
+2026-12-23T13:08:54.393Z [INFO] [OMEGA] workflow.started
+2026-12-23T13:08:54.394Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T13:08:54.395Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T13:08:54.396Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T13:08:54.405Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T13:08:54.406Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T13:08:54.407Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T13:08:54.408Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T13:08:54.409Z [INFO] [OMEGA] workflow.finished
+2026-12-23T13:08:54.410Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T13:26:54.464Z [INFO] [OMEGA] workflow.started
+2026-12-23T13:26:54.465Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T13:26:54.467Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T13:26:54.469Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T13:26:54.471Z [INFO] [SCAN] cycle 6: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T13:26:54.473Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T13:26:54.482Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T13:26:54.483Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T13:26:54.486Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T13:26:54.488Z [INFO] [OMEGA] workflow.finished
+2026-12-23T13:26:54.494Z [INFO] [OMEGA] workflow.started
+2026-12-23T13:26:54.495Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T13:26:54.496Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T13:26:54.497Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T13:26:54.510Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T13:26:54.511Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T13:26:54.512Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T13:26:54.512Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T13:26:54.513Z [INFO] [OMEGA] workflow.finished
+2026-12-23T13:26:54.514Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T13:44:54.552Z [INFO] [OMEGA] workflow.started
+2026-12-23T13:44:54.555Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T13:44:54.556Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T13:44:54.558Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T13:44:54.560Z [INFO] [SCAN] cycle 7: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T13:44:54.566Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T13:44:54.573Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T13:44:54.574Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T13:44:54.575Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T13:44:54.576Z [INFO] [OMEGA] workflow.finished
+2026-12-23T13:44:54.577Z [INFO] [OMEGA] workflow.started
+2026-12-23T13:44:54.578Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T13:44:54.579Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T13:44:54.579Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T13:44:54.586Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T13:44:54.587Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T13:44:54.588Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T13:44:54.589Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T13:44:54.589Z [INFO] [OMEGA] workflow.finished
+2026-12-23T13:44:54.590Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T14:02:54.637Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:02:54.638Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:02:54.639Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:02:54.640Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T14:02:54.642Z [INFO] [SCAN] cycle 8: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T14:02:54.644Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T14:02:54.651Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T14:02:54.652Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:02:54.653Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:02:54.653Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:02:54.655Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:02:54.655Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:02:54.656Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:02:54.657Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T14:02:54.666Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T14:02:54.666Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T14:02:54.667Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:02:54.668Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:02:54.668Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:02:54.669Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T14:20:54.706Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:20:54.709Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:20:54.711Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:20:54.713Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T14:20:54.715Z [INFO] [SCAN] cycle 9: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T14:20:54.724Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T14:20:54.732Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T14:20:54.734Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:20:54.735Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:20:54.736Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:20:54.739Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:20:54.741Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:20:54.742Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:20:54.743Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T14:20:54.751Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T14:20:54.752Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T14:20:54.754Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:20:54.755Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:20:54.756Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:20:54.758Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T14:38:54.777Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:38:54.779Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:38:54.780Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:38:54.782Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T14:38:54.783Z [INFO] [SCAN] cycle 10: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T14:38:54.785Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T14:38:54.792Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T14:38:54.793Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:38:54.794Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:38:54.795Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:38:54.796Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:38:54.797Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:38:54.798Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:38:54.798Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T14:38:54.805Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T14:38:54.806Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T14:38:54.806Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:38:54.807Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:38:54.808Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:38:54.808Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T14:56:54.853Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:56:54.855Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:56:54.856Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:56:54.857Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T14:56:54.859Z [INFO] [SCAN] cycle 11: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T14:56:54.865Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T14:56:54.874Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T14:56:54.874Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:56:54.875Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:56:54.877Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:56:54.878Z [INFO] [OMEGA] workflow.started
+2026-12-23T14:56:54.879Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T14:56:54.879Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T14:56:54.880Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T14:56:54.889Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T14:56:54.890Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T14:56:54.891Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T14:56:54.891Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T14:56:54.892Z [INFO] [OMEGA] workflow.finished
+2026-12-23T14:56:54.892Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T15:14:54.981Z [INFO] [OMEGA] workflow.started
+2026-12-23T15:14:54.988Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T15:14:54.991Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T15:14:54.993Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T15:14:55.004Z [INFO] [SCAN] cycle 12: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T15:14:55.014Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T15:14:55.026Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T15:14:55.028Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T15:14:55.032Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T15:14:55.036Z [INFO] [OMEGA] workflow.finished
+2026-12-23T15:14:55.043Z [INFO] [OMEGA] workflow.started
+2026-12-23T15:14:55.045Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T15:14:55.047Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T15:14:55.053Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T15:14:55.076Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T15:14:55.077Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T15:14:55.082Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T15:14:55.085Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T15:14:55.088Z [INFO] [OMEGA] workflow.finished
+2026-12-23T15:14:55.090Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T15:32:55.149Z [INFO] [OMEGA] workflow.started
+2026-12-23T15:32:55.156Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T15:32:55.158Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T15:32:55.161Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T15:32:55.165Z [INFO] [SCAN] cycle 13: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T15:32:55.180Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T15:32:55.194Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T15:32:55.195Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T15:32:55.198Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T15:32:55.201Z [INFO] [OMEGA] workflow.finished
+2026-12-23T15:32:55.205Z [INFO] [OMEGA] workflow.started
+2026-12-23T15:32:55.207Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T15:32:55.209Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T15:32:55.211Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T15:32:55.225Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T15:32:55.227Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T15:32:55.229Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T15:32:55.231Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T15:32:55.234Z [INFO] [OMEGA] workflow.finished
+2026-12-23T15:32:55.235Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T15:50:55.309Z [INFO] [OMEGA] workflow.started
+2026-12-23T15:50:55.315Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T15:50:55.319Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T15:50:55.322Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T15:50:55.327Z [INFO] [SCAN] cycle 14: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T15:50:55.334Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T15:50:55.351Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T15:50:55.354Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T15:50:55.356Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T15:50:55.359Z [INFO] [OMEGA] workflow.finished
+2026-12-23T15:50:55.366Z [INFO] [OMEGA] workflow.started
+2026-12-23T15:50:55.368Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T15:50:55.369Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T15:50:55.372Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T15:50:55.394Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T15:50:55.396Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T15:50:55.398Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T15:50:55.400Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T15:50:55.402Z [INFO] [OMEGA] workflow.finished
+2026-12-23T15:50:55.404Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T16:08:55.486Z [INFO] [OMEGA] workflow.started
+2026-12-23T16:08:55.494Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T16:08:55.500Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T16:08:55.505Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T16:08:55.512Z [INFO] [SCAN] cycle 15: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T16:08:55.527Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T16:08:55.541Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T16:08:55.543Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T16:08:55.545Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T16:08:55.548Z [INFO] [OMEGA] workflow.finished
+2026-12-23T16:08:55.553Z [INFO] [OMEGA] workflow.started
+2026-12-23T16:08:55.555Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T16:08:55.557Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T16:08:55.559Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T16:08:55.574Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T16:08:55.576Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T16:08:55.578Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T16:08:55.581Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T16:08:55.584Z [INFO] [OMEGA] workflow.finished
+2026-12-23T16:08:55.586Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T16:26:55.615Z [INFO] [OMEGA] workflow.started
+2026-12-23T16:26:55.617Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T16:26:55.618Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T16:26:55.620Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T16:26:55.622Z [INFO] [SCAN] cycle 16: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T16:26:55.628Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T16:26:55.636Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T16:26:55.637Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T16:26:55.638Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T16:26:55.639Z [INFO] [OMEGA] workflow.finished
+2026-12-23T16:26:55.642Z [INFO] [OMEGA] workflow.started
+2026-12-23T16:26:55.642Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T16:26:55.643Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T16:26:55.644Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T16:26:55.654Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T16:26:55.655Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T16:26:55.656Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T16:26:55.656Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T16:26:55.658Z [INFO] [OMEGA] workflow.finished
+2026-12-23T16:26:55.658Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T16:44:55.689Z [INFO] [OMEGA] workflow.started
+2026-12-23T16:44:55.691Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T16:44:55.692Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T16:44:55.693Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T16:44:55.695Z [INFO] [SCAN] cycle 17: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T16:44:55.704Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T16:44:55.714Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T16:44:55.715Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T16:44:55.716Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T16:44:55.717Z [INFO] [OMEGA] workflow.finished
+2026-12-23T16:44:55.720Z [INFO] [OMEGA] workflow.started
+2026-12-23T16:44:55.721Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T16:44:55.722Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T16:44:55.723Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T16:44:55.729Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T16:44:55.730Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T16:44:55.731Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T16:44:55.732Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T16:44:55.733Z [INFO] [OMEGA] workflow.finished
+2026-12-23T16:44:55.734Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T17:02:55.771Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:02:55.773Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:02:55.778Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:02:55.781Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T17:02:55.783Z [INFO] [SCAN] cycle 18: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T17:02:55.786Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T17:02:55.797Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T17:02:55.798Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:02:55.799Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:02:55.800Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:02:55.802Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:02:55.803Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:02:55.803Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:02:55.809Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T17:02:55.817Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T17:02:55.818Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T17:02:55.818Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:02:55.819Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:02:55.820Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:02:55.821Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T17:20:55.853Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:20:55.855Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:20:55.858Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:20:55.860Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T17:20:55.863Z [INFO] [SCAN] cycle 19: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T17:20:55.872Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T17:20:55.879Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T17:20:55.880Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:20:55.881Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:20:55.883Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:20:55.886Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:20:55.887Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:20:55.887Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:20:55.888Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T17:20:55.895Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T17:20:55.897Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T17:20:55.899Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:20:55.900Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:20:55.901Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:20:55.902Z [INFO] [PACING] sleeping 1080s until the next cycle
+2026-12-23T17:38:55.978Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:38:55.983Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:38:55.993Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:38:56.008Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T17:38:56.022Z [INFO] [SCAN] cycle 20: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T17:38:56.030Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T17:38:56.049Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T17:38:56.079Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:38:56.082Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:38:56.085Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:38:56.088Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:38:56.089Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:38:56.091Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:38:56.092Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T17:38:56.110Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T17:38:56.111Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T17:38:56.114Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:38:56.116Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:38:56.117Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:38:56.121Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T17:38:56.123Z [INFO] [EXIT] shift finished
+2026-12-23T17:54:52.355Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:54:52.359Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:54:52.363Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:54:52.366Z [INFO] [OMEGA] workflow.step.started (scan)
+2026-12-23T17:54:52.371Z [INFO] [SCAN] cycle 21: scanning C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\sample-target
+2026-12-23T17:54:52.377Z [INFO] [SCAN] source=local queued=0 skipped=2 review=1
+2026-12-23T17:54:52.384Z [INFO] [OMEGA] workflow.step.finished (scan)
+2026-12-23T17:54:52.385Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:54:52.387Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:54:52.390Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:54:52.392Z [INFO] [OMEGA] workflow.started
+2026-12-23T17:54:52.393Z [INFO] [OMEGA] workflow.step.started (input)
+2026-12-23T17:54:52.394Z [INFO] [OMEGA] workflow.step.finished (input)
+2026-12-23T17:54:52.395Z [INFO] [OMEGA] workflow.step.started (report)
+2026-12-23T17:54:52.404Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T17:54:52.405Z [INFO] [OMEGA] workflow.step.finished (report)
+2026-12-23T17:54:52.408Z [INFO] [OMEGA] workflow.step.started (final)
+2026-12-23T17:54:52.409Z [INFO] [OMEGA] workflow.step.finished (final)
+2026-12-23T17:54:52.410Z [INFO] [OMEGA] workflow.finished
+2026-12-23T17:54:52.412Z [INFO] [REPORT] morning report written to C:\Users\imusm\Tirion\Projects\nightshift-tech-debt-crew\create-new-node-js-esm\nightshift-tech-debt-crew\runs\morning-report.md
+2026-12-23T17:54:52.412Z [INFO] [EXIT] shift finished

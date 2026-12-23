@@ -115,3 +115,7 @@ Runtime dependencies are strictly limited to `@future-agi/omega-core`, `@future-
 - **Tirion:** Planning, initial scaffolding, and runtime fixes.
 - **Omega (`@future-agi/omega-*`):** Agent orchestration and persistent memory layer (`FileMemoryStore` with Windows symlink `EPERM` JSON fallback).
 - **Antigravity:** Post-interruption audit, debugging, Windows hardening, test expansion, and lint/verification pass.
+
+## AI Tools Used
+- **Tirion** (project scaffolding and live headless Fixer agent)
+- **Gemini & Antigravity** (architecture review, debugging, and documentation assistance)
