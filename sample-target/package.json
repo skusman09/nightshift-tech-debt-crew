@@ -1,0 +1,10 @@
+{
+  "name": "sample-target",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sample target for the Night Shift Tech Debt Crew demo: plain JavaScript with a few intentional safe tech-debt smells and green unit tests.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

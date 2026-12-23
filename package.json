@@ -1,0 +1,28 @@
+{
+  "name": "nightshift-tech-debt-crew",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Night Shift Tech Debt Crew: an unattended Omega agent team that scans a target Git repository for safe tech debt, fixes it headlessly with a coding-agent CLI worker, verifies each fix, and writes an honest morning report.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/cli.js",
+    "demo": "node --env-file-if-exists=.env src/cli.js --demo",
+    "test": "node --test \"test/**/*.test.js\"",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.8.3",
+    "@future-agi/omega-memory": "^1.8.3",
+    "@future-agi/omega-sdk": "^1.8.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "globals": "^17.15.1"
+  }
+}
